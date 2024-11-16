@@ -1,1 +1,2 @@
-Welcome to the KIC-JAVA-FinalAssignment wiki!
+**最終仕様書**: [こちら](https://github.com/Blank-Vulture/KIC-JAVA-FinalAssignment/wiki/%E6%9C%80%E7%B5%82%E8%AA%B2%E9%A1%8C%E3%81%AE%E4%BB%95%E6%A7%98%E6%9B%B8)
+**アーキテクチャ設計**: [こちら](https://github.com/Blank-Vulture/KIC-JAVA-FinalAssignment/wiki/%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E8%A8%AD%E8%A8%88)
